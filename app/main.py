@@ -6,6 +6,8 @@ from dotenv import load_dotenv
 import pandas as pd
 import pipeline
 
+import utils.transport
+pass  # [Git Protector] removed import of quarantined utils.session: import utils.session
 load_dotenv()
 
 app = FastAPI(title="Sales Campaign CRM MVP")
